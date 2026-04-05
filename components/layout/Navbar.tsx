@@ -1,4 +1,5 @@
 // components/Navbar.tsx
+"use client";
 import React from 'react';
 import { Button } from "@/components/ui/button";
 import {
@@ -33,7 +34,39 @@ export default function Navbar() {
                     <NavigationMenu>
                         <NavigationMenuList>
                             <NavigationMenuItem>
-
+                                <NavigationMenuTrigger className="text-lg"> Menu Kami
+                                    <NavigationMenuContent>
+                                        <ul className="grid gap-2 p-6 md:w-[400px] lg:w-screen lg:grid-cols-2">
+                                            <li className="row-span-3">
+                                                <NavigationMenuLink asChild>
+                                                    <a className="flex h-full w-full select-none flex-col justify-end rounded-md bg-linear-to-b from-amber-50 to-amber-100 p-6 no-underline outline-none focus:shadow-md" href="/">
+                                                        <Coffee className="h-6 w-6 text-amber-700 mb-4" />
+                                                        <div className="mb-2 mt-4 text-lg font-medium text-slate-900">Biji Kopi Pilihan</div>
+                                                        <p className="text-sm leading-tight text-slate-600">Eksplorasi rasa dari berbagai daerah di Indonesia.</p>
+                                                    </a>
+                                                </NavigationMenuLink>
+                                            </li>
+                                            <li>
+                                                <a href="/espresso" className="block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-slate-100 hover:text-slate-900 focus:bg-slate-100">
+                                                    <div className="text-sm font-medium leading-none">Espresso Based</div>
+                                                    <p className="line-clamp-2 text-sm leading-snug text-slate-500">Latte, Cappuccino, Macchiato</p>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="/manual-brew" className="block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-slate-100 hover:text-slate-900 focus:bg-slate-100">
+                                                    <div className="text-sm font-medium leading-none">Manual Brew</div>
+                                                    <p className="line-clamp-2 text-sm leading-snug text-slate-500">V60, Aeropress, French Press</p>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="/non-coffee" className="block select-none space-y-1 rounded-md p-3 leading-none no-underline outline-none transition-colors hover:bg-slate-100 hover:text-slate-900 focus:bg-slate-100">
+                                                    <div className="text-sm font-medium leading-none">Non Coffee</div>
+                                                    <p className="line-clamp-2 text-sm leading-snug text-slate-500">Latte, Cappuccino, Macchiato</p>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </NavigationMenuContent>
+                                </NavigationMenuTrigger>
                             </NavigationMenuItem>
                         </NavigationMenuList>
                     </NavigationMenu>
